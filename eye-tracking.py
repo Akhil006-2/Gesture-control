@@ -2,7 +2,7 @@ import cv2
 import mediapipe as mp
 import time
 import pyautogui
-
+import os
 print("Eye Cursor + Click + Scroll Control Started")
 
 cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
